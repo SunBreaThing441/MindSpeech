@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🌱 Silent Voice
+# 🌱 MindSpeech
 ### An Accessible AAC Communication App, Built on a Real On-Device Computer Vision Pipeline
 
 A communication tool for nonverbal and speech-impaired users — text, voice, pictures, and sign language, all in one interface — wrapped in a gamified "garden" that grows as you communicate, so progress feels like progress, not therapy homework.
